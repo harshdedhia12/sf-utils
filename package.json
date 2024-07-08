@@ -1,13 +1,13 @@
 {
   "name": "@harshdedhia12/sf-utils",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Package for trying out GITHUB Package Registry",
   "main": "index.js",
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/@harshdedhia12"
   },
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "keywords": [],
   "author": "",
